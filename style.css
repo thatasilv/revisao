@@ -1,0 +1,37 @@
+body{
+  background-color: rgb(31, 31, 31);
+}
+
+h1{
+  color: rgb(255, 182, 182);
+  text-align: center;
+}
+
+#p1{
+  color: rgb(155, 123, 129);
+  text-align: center;
+}
+
+.bloco{
+  padding: 20px;
+  margin: 30px;
+  border-radius: 10px;
+  width: 400px;
+  background-color: rgb(255, 255, 255);
+  text-align: center;
+  font-family: cursive, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.gh2{
+  color: rgb(0, 0, 0);
+}
+
+.gp{
+  color: rgb(177, 0, 0);
+}
+
+
+
+.central{
+ 
+}
